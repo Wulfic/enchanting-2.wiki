@@ -1,29 +1,34 @@
 # Installation
 
+> **Until 1.2.0 is released:** the latest release, 1.1.0, is Fabric only, and its jars have no loader in the name
+> (`enchanting2-1.1.0+26.3.jar`). The NeoForge and Forge jars, the `-fabric` / `-neoforge` / `-forge` names below
+> and the config screen without YACL arrive with 1.2.0.
+
 ## Requirements
 
 | | |
 |---|---|
-| Minecraft | Java Edition **1.21.11**, **26.1 to 26.1.2**, **26.2** or **26.3** (one jar each, below) |
-| Loader | [Fabric Loader](https://fabricmc.net/use/) 0.19.5 or newer |
-| Required | [Fabric API](https://modrinth.com/mod/fabric-api) |
-| Optional | [Mod Menu](https://modrinth.com/mod/modmenu) and [YACL](https://modrinth.com/mod/yacl), both needed for the in-game config screen |
+| Minecraft | Java Edition **1.21.11**, **26.1 to 26.1.2**, **26.2** or **26.3** (one jar per version line and loader, below) |
+| Loader | [Fabric Loader](https://fabricmc.net/use/) 0.19.5 or newer, [NeoForge](https://neoforged.net/) (26.1.2, 26.2, 26.3) or [Forge](https://files.minecraftforge.net/) (26.1.2, 26.2, 26.3) |
+| Required | Fabric: [Fabric API](https://modrinth.com/mod/fabric-api). NeoForge and Forge: nothing else |
+| Optional | Fabric: [Mod Menu](https://modrinth.com/mod/modmenu) for the in-game config screen, and [YACL](https://modrinth.com/mod/yacl) if you'd rather have YACL's. NeoForge and Forge: nothing, the screen is in the mod list |
 | Java | 21 or newer for 1.21.11, 25 or newer for 26.x |
 
 ## Singleplayer
 
-1. Install Fabric Loader for your Minecraft version.
-2. Download the jar for that version from the
+1. Install Fabric Loader, NeoForge or Forge for your Minecraft version.
+2. Download the jar for that version and loader from the
    [latest release](https://github.com/Wulfic/enchanting-2/releases/latest) (not a `-sources` jar):
 
-   | Your Minecraft | Download | Java |
-   |---|---|---|
-   | 1.21.11 | `enchanting2-<version>+1.21.11.jar` | 21 |
-   | 26.1, 26.1.1, 26.1.2 | `enchanting2-<version>+26.1-26.1.2.jar` | 25 |
-   | 26.2 | `enchanting2-<version>+26.2.jar` | 25 |
-   | 26.3 | `enchanting2-<version>+26.3.jar` | 25 |
+   | Your Minecraft | Fabric | NeoForge | Forge | Java |
+   |---|---|---|---|---|
+   | 1.21.11 | `enchanting2-<version>+1.21.11-fabric.jar` | — | — | 21 |
+   | 26.1, 26.1.1 | `enchanting2-<version>+26.1-26.1.2-fabric.jar` | — | — | 25 |
+   | 26.1.2 | `enchanting2-<version>+26.1-26.1.2-fabric.jar` | `enchanting2-<version>+26.1.2-neoforge.jar` | `enchanting2-<version>+26.1.2-forge.jar` | 25 |
+   | 26.2 | `enchanting2-<version>+26.2-fabric.jar` | `enchanting2-<version>+26.2-neoforge.jar` | `enchanting2-<version>+26.2-forge.jar` | 25 |
+   | 26.3 | `enchanting2-<version>+26.3-fabric.jar` | `enchanting2-<version>+26.3-neoforge.jar` | `enchanting2-<version>+26.3-forge.jar` | 25 |
 
-3. Put it and Fabric API in your `mods` folder. Add Mod Menu and YACL if you want the config screen.
+3. Put it in your `mods` folder. On Fabric, add Fabric API too, and Mod Menu if you want the config screen.
 
 Your first launch writes the config files to `config/enchanting2/` (see [Configuration](Configuration)).
 
